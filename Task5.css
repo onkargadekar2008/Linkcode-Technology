@@ -31,13 +31,6 @@ body {
 }
 
 
-.card-top {
-    height: 200px;
-    background-color: #3868e9;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
 
 .card-top img {
     width: 130px;
