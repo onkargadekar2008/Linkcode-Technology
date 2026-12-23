@@ -1,0 +1,42 @@
+
+.insta {
+    height: 350px;
+    width: 350px;
+    background: linear-gradient(purple, red, orange);
+    border: 0px solid black;
+    border-radius: 50px;
+    display: inline-block;
+    align-items: center;
+}
+
+.square {
+    height: 240px;
+    width:  240px;
+    border-radius: 50px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    margin-right: 40px;
+    border: 12px solid white;
+  
+}
+
+.circle {
+    height: 80px;
+    width:  80px;
+    margin-top: -227px;
+    margin-left: 114px;
+    border: 13px solid white;
+    border-radius: 110%;
+}
+
+.dot {
+    height: 30px;
+    width: 30px;
+    margin-top: -151px;
+    margin-left: 241px;
+    background-color: white;
+     border-radius: 50%;
+   
+}
+

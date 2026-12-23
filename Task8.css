@@ -1,0 +1,27 @@
+.circle {
+    height: 450px;
+    width:  450px;   
+    margin-top: 90px;
+    margin-left: 150px;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+
+.conic {
+    height: 450px;
+    width: 450px;
+    margin-top: -451px;
+    margin-left: 151px;
+    border-radius: 50%;
+
+   background-image: conic-gradient(
+    yellow 0deg 45deg,
+        black 45deg 90deg,
+        pink 90deg 135deg,
+        blue 135deg 180deg,
+        red 180deg 225deg,
+        green 225deg 270deg,
+        darkblue 270deg 315deg,
+        lightyellow 315deg 360deg
+   );
+}
