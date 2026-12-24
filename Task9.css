@@ -1,0 +1,54 @@
+body{
+    background-color: black;
+    
+}
+
+
+
+
+.box{
+    width: 182px;
+    height: 190px;
+    display: inline-block;
+    background-size: cover;
+
+    }
+
+    .box1{
+        background-color: black;
+    }
+
+    .box2{
+        background-image: url(sparrow.jpg);
+        background-size: cover;
+    }
+
+    .box3{
+        background-image: url(butterfly.jpg);
+        background-size: cover;
+
+    }
+
+    .box4{
+        background-color: black;
+    }
+
+    .box5{
+        background-color: black;
+    }
+
+    .box6{
+        background-image: url(sparrow.jpg);
+        background-size: cover;
+
+    }
+
+    .box7{
+        background-image: url(butterfly.jpg);
+        background-size: cover;
+
+    }
+     
+    .box8{
+        background-color: black;
+    }
