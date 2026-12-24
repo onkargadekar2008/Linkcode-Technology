@@ -52,6 +52,7 @@ body {
     linear-gradient(135deg, blue, red, yellow, green) border-box;
 }
 
+
 /* Case 4 */
 .case4 {
     border-top: 5px solid red;
