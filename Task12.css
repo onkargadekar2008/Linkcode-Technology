@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.solar-system {
+    width: 100%;
+    height: 100vh;
+
+    background-image: url("galaxy.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    letter-spacing: 4px;
+    font-size: 30px;
+}
+
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+.orbit1 {
+    width: 18%;
+    height: 15%;
+}
+
+.orbit2 {
+    width: 27%;
+    height: 23%;
+}
+
+.orbit3 {
+    width: 36%;
+    height: 30%;
+}
+
+.orbit4 {
+    width: 45%;
+    height: 37%;
+}
+
+.orbit5 {
+    width: 56%;
+    height: 45%;
+}
+
+.orbit6 {
+    width: 68%;
+    height: 54%;
+}
+
+.orbit7 {
+    width: 80%;
+    height: 64%;
+}
+
+.orbit8 {
+    width: 94%;
+    height: 76%;
+}
+
+.planet {
+    position: absolute;
+    top: 50%;
+    left: 0;
+
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.mercury {
+    width: 9px;
+    height: 9px;
+    background: #aaa49a;
+}
+
+.venus {
+    width: 15px;
+    height: 15px;
+    background: #c99b65;
+}
+
+.earth {
+    width: 21px;
+    height: 21px;
+    background: #287dbb;
+    box-shadow: inset -5px -3px 5px #163b60;
+}
+
+.mars {
+    width: 16px;
+    height: 16px;
+    background: #b85d42;
+}
+
+.jupiter {
+    width: 35px;
+    height: 35px;
+    background: #c4a47e;
+    box-shadow: inset -8px -3px 8px #73583d;
+}
+
+.saturn {
+    width: 29px;
+    height: 29px;
+    background: #d6c08c;
+    box-shadow: inset -6px -3px 6px #8d7955;
+}
+
+.saturn-ring {
+    position: absolute;
+    width: 48px;
+    height: 13px;
+    border: 2px solid #ded1ad;
+    border-radius: 50%;
+    top: 8px;
+    left: -10px;
+    transform: rotate(-20deg);
+}
+
+.uranus {
+    width: 25px;
+    height: 25px;
+    background: #80c7d4;
+}
+
+.neptune {
+    width: 23px;
+    height: 23px;
+    background: #315eaf;
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 18px;
+    }
+
+    .orbit {
+        border-width: 1px;
+    }
+}
