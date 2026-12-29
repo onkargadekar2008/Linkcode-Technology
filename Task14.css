@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    color:green;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #eaf7ed;
+    padding: 30px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.card h2 {
+    color: #24583e;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #333;
+}
+
+.shadow:hover {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.move:hover {
+    transform: translateY(-15px);
+}
+
+.rotate:hover {
+    transform: rotate(5deg);
+}
+
+.shrink:hover {
+    transform: scale(0.9);
+}
+
+.grow:hover {
+    transform: scale(1.1);
+}
+
+.pulse:hover {
+    animation: pulse 0.7s infinite alternate;
+}
+
+@keyframes pulse {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.08);
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
